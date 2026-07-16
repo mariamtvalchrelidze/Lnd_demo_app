@@ -1,7 +1,11 @@
 package alex.valker91.lnd_demo_app.ui.fitnesse
 
-import io.appium.java_client.android.AndroidDriver
+import io.appium.java_client.AppiumDriver
 
 object AppiumContext {
-    var driver: AndroidDriver? = null
+    /**
+     * Shared by FitNesse fixtures.
+     * Android fixtures set AndroidDriver, iOS fixtures set IOSDriver.
+     */
+    var driver: AppiumDriver? = null
 }
