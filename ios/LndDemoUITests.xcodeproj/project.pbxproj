@@ -1,0 +1,250 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" : 1,
+	"classes" : [
+	],
+	"objectVersion" : 56,
+	"objects" : {
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* LndDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LndDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000002 /* AccountBalanceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountBalanceUITests.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* NetworkSpeedUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkSpeedUITests.swift; sourceTree = "<group>"; };
+		000000000000000000000004 /* BaseUITestCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseUITestCase.swift; sourceTree = "<group>"; };
+		000000000000000000000005 /* LaunchConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchConfiguration.swift; sourceTree = "<group>"; };
+		000000000000000000000006 /* Waits.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Waits.swift; sourceTree = "<group>"; };
+		000000000000000000000007 /* A11yId.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = A11yId.swift; sourceTree = "<group>"; };
+		000000000000000000000008 /* FirstScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstScreen.swift; sourceTree = "<group>"; };
+		000000000000000000000009 /* SecondScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondScreen.swift; sourceTree = "<group>"; };
+		00000000000000000000000A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXBuildFile section */
+		000000000000000000000101 /* AccountBalanceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* AccountBalanceUITests.swift */; };
+		000000000000000000000102 /* NetworkSpeedUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* NetworkSpeedUITests.swift */; };
+		000000000000000000000103 /* BaseUITestCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* BaseUITestCase.swift */; };
+		000000000000000000000104 /* LaunchConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* LaunchConfiguration.swift */; };
+		000000000000000000000105 /* Waits.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* Waits.swift */; };
+		000000000000000000000106 /* A11yId.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* A11yId.swift */; };
+		000000000000000000000107 /* FirstScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000008 /* FirstScreen.swift */; };
+		000000000000000000000108 /* SecondScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* SecondScreen.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXGroup section */
+		000000000000000000000200 = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000A /* README.md */,
+				000000000000000000000210 /* LndDemoUITests */,
+				000000000000000000000201 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000201 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* LndDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000210 /* LndDemoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000220 /* FeatureTests */,
+				000000000000000000000230 /* Base */,
+				000000000000000000000240 /* PageObjects */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000220 /* FeatureTests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000002 /* AccountBalanceUITests.swift */,
+				000000000000000000000003 /* NetworkSpeedUITests.swift */,
+			);
+			path = FeatureTests;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000230 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000004 /* BaseUITestCase.swift */,
+				000000000000000000000005 /* LaunchConfiguration.swift */,
+				000000000000000000000006 /* Waits.swift */,
+				000000000000000000000007 /* A11yId.swift */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000240 /* PageObjects */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000008 /* FirstScreen.swift */,
+				000000000000000000000009 /* SecondScreen.swift */,
+			);
+			path = PageObjects;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000300 /* LndDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000400 /* Build configuration list for PBXNativeTarget "LndDemoUITests" */;
+			buildPhases = (
+				000000000000000000000310 /* Sources */,
+				000000000000000000000311 /* Frameworks */,
+				000000000000000000000312 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LndDemoUITests;
+			productName = LndDemoUITests;
+			productReference = 000000000000000000000001 /* LndDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000350 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 9999;
+				TargetAttributes = {
+					000000000000000000000300 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000360 /* Build configuration list for PBXProject "LndDemoUITests" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000200;
+			productRefGroup = 000000000000000000000201 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000300 /* LndDemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000312 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000310 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000101 /* AccountBalanceUITests.swift in Sources */,
+				000000000000000000000102 /* NetworkSpeedUITests.swift in Sources */,
+				000000000000000000000103 /* BaseUITestCase.swift in Sources */,
+				000000000000000000000104 /* LaunchConfiguration.swift in Sources */,
+				000000000000000000000105 /* Waits.swift in Sources */,
+				000000000000000000000106 /* A11yId.swift in Sources */,
+				000000000000000000000107 /* FirstScreen.swift in Sources */,
+				000000000000000000000108 /* SecondScreen.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000311 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000500 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.LndDemoUITests";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+			};
+			name = Debug;
+		};
+
+		000000000000000000000501 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.LndDemoUITests";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+			};
+			name = Release;
+		};
+
+		000000000000000000000520 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+
+		000000000000000000000521 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000360 /* Build configuration list for PBXProject "LndDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000520 /* Debug */,
+				000000000000000000000521 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+
+		000000000000000000000400 /* Build configuration list for PBXNativeTarget "LndDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000500 /* Debug */,
+				000000000000000000000501 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 000000000000000000000350 /* Project object */;
+}
